@@ -6,6 +6,8 @@ Do fast brain ripples during deep sleep differ between focal and generalized epi
 
 ![Ripple rate across the scalp for each group](figures/ripple-scalp-map.png)
 
+Read the [case study](https://sheikhabdullah-dev.github.io/work/ripplecortex/).
+
 ## What I found
 
 Ripples were more frequent in the focal group, but **the difference was not statistically significant**.
@@ -17,7 +19,7 @@ Ripples were more frequent in the focal group, but **the difference was not stat
 | Effect size (Hedges' g) | 0.47, 95% CI -0.35 to 1.30 |
 | Welch test / permutation test | p = 0.077 / p = 0.267 |
 
-The EEGLAB study holds 9 generalized patients, but only 8 of them appear in the ripple comparison. The groups are small and uneven, and scalp EEG picks up muscle activity in the same frequency range, so treat this as exploratory.
+Treat this as exploratory, for the reasons under [Limits](#limits).
 
 ![Ripple rate by group](figures/ripple-rate-by-group.png)
 
@@ -51,8 +53,15 @@ ripplecortex
 
 It downloads the recordings it needs on the first run, which takes hours. Figures are saved to `graphs/`.
 
+## Limits
+
+- The groups are small and uneven: 21 patients against 8.
+- Scalp EEG picks up muscle activity in the same frequency range as ripples.
+- The EEGLAB study holds 9 generalized patients, but only 8 of them appear in the ripple comparison.
+- This is a learning project, not a medical tool.
+
 ## Data
 
 Recordings come from the public OpenNeuro dataset [ds003555](https://openneuro.org/datasets/ds003555). Patients are identified only by the dataset's own codes. Cite the dataset and its authors if you reuse them.
 
-Axis labels in the figures were darkened after export so they can be read. The plotted data is unchanged. This is a learning project, not a medical tool.
+Axis labels in the figures were darkened after export so they can be read. The plotted data is unchanged.
