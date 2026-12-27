@@ -1,4 +1,4 @@
-# Ripplecortex
+# Ripplecortex: EEG ripple detection in epilepsy
 
 Finding fast brain ripples in epilepsy recordings.
 
